@@ -1,0 +1,17 @@
+# Complex example combining multiple filters:
+fd -p '.*/logs/.*\.log' --newer 7d --size +10m /var/log
+
+# Search for hidden and ignored files:
+fd -HI <search query>
+
+fd --newer 2h
+
+# Filter by modification time (files older than 30 days):
+fd --older 30d
+
+# Match full path instead of just filename:
+fd -p 'src/.*/test'
+
+# Filter by file size (larger than 1GB):
+fd --size +1g
+
